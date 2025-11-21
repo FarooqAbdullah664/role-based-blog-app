@@ -11,7 +11,6 @@ const app = express();
 const PORT = process.env.PORT || 5000;
 
 // Replace with your MongoDB URI (or set as environment variable)
-const MONGO_URI = process.env.MONGO_URI || "mongodb+srv://Farooqabdullah:Farooq@cluster0.mmqaeni.mongodb.net/roleAuthDB?retryWrites=true&w=majority";
 
 app.use(cors());
 app.use(bodyParser.json());
